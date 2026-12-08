@@ -1,10 +1,11 @@
 # Ex.No: 9  Implementation of RollarBall Design using Reinforcement Learning 
-### DATE:                                                                            
-### REGISTER NUMBER : 
+### DATE: 02/12/26                                                                  
+### REGISTER NUMBER : 212225240178
 ### AIM: 
 To write a program to design RollerBall and train the Rollerbal by Reinforcement learning  in Unity 
 ### Installation Required 
 ```
+
 1.Check sytem have python 3.10.0  ( if any higher version then uninstall and install python3.10.0)
 2. Open commandprompt and Create and activate Python virtualenv by
      python -m venv venv 
@@ -157,12 +158,25 @@ behaviors:
     max_steps: 500000
     time_horizon: 64
     summary_freq: 10000
+```
 ### Output:
 
+<img width="1531" height="727" alt="Screenshot 2026-12-03 103637" src="https://github.com/user-attachments/assets/93358b4c-08ce-4a42-8f0b-677fb414db7c" />
+
+<img width="1917" height="1046" alt="Screenshot 2026-12-04 090950" src="https://github.com/user-attachments/assets/f11fc393-90c8-4b05-9894-8b6c2318d5fd" />
 
 
+<img width="603" height="398" alt="Screenshot 2026-12-04 090959" src="https://github.com/user-attachments/assets/4e9fb2f6-10fe-4e23-89a2-40745c48606b" />
 
+<img width="726" height="507" alt="WhatsApp Image 2026-12-07 at 7 04 43 PM" src="https://github.com/user-attachments/assets/eadb3cce-5e44-4b5d-9184-b03be0e76242" />
 
+<img width="1453" height="478" alt="WhatsApp Image 2026-12-07 at 7 04 44 PM" src="https://github.com/user-attachments/assets/e4a8078f-913a-4940-8c2e-673eacd12871" />
+
+<img width="1453" height="497" alt="WhatsApp Image 2026-12-07 at 7 04 44 P" src="https://github.com/user-attachments/assets/a2ee2a74-3415-4e6a-ac94-6796357bef61" />
+
+<img width="1450" height="511" alt="WhatsApp Image 2026-12-07 at 7 04 45 PM" src="https://github.com/user-attachments/assets/68fba072-49ad-480d-b0de-ed111f3185d9" />
+
+<img width="1446" height="528" alt="WhatsApp Image 2026-12-07 at 7 04 45 P" src="https://github.com/user-attachments/assets/7182f023-ac5b-4575-9eb7-b6eef525e2ab" />
 
 
 
